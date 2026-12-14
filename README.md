@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**umerAnsari721/umerAnsari721** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Embedded Software Engineer
 
-Here are some ideas to get you started:
+Embedded software development, real-time systems and
+system-level programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Focus
+
+- C / C++
+- Embedded Systems
+- RTOS and Multitasking
+- Firmware Architecture
+- Communication Protocols
+- Python Development
+- Software Verification and Testing
+
+## Selected Projects
+
+| Project | Technology | Focus |
+|---|---|---|
+| File Encryption Tool | C | File I/O, cryptography, memory management |
+| Embedded Data Analyzer | Python | Data processing and visualization |
+| RTOS Communication Demo | C | Tasks, queues, synchronization |
+
+## Engineering Interests
+
+Real-time systems, avionics, embedded Linux,
+firmware reliability and safety-critical software.
